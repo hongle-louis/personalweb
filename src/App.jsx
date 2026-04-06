@@ -1,7 +1,5 @@
 import React, { useState } from 'react';
 import {
-  GithubIcon,
-  LinkedinIcon,
   Mail,
   Phone,
   Award,
